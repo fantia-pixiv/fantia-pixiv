@@ -2,20 +2,36 @@ henlo
 
 i am noob C programmer
 
-im still learning
+still learning
 
----
+## Core Stack & Tools
 
-Tech Stack
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,vscode" alt="Core Technologies" />
+  </a>
+</p>
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+## Local AI Ecosystem
 
-Code Editor
+* **Ollama** `[ Runtime & Orchestration ]`
+  > Local engine for running and serving quantized models.  
+  <img src="https://badgen.net/badge/Engine/Ollama/000000?icon=terminal" alt="Ollama Badge" />
 
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+* **Qwen** `[ Language Model ]`
+  > High-performance open-weight model for code and logic.  
+  <img src="https://badgen.net/badge/LLM/Qwen/615eff" alt="Qwen Badge" />
 
----
+* **Llama Stheno** `[ Instruction Model ]`
+  > Specialized fine-tune for complex conversational & contextual instruction.  
+  <img src="https://badgen.net/badge/Model/Stheno/412991" alt="Stheno Badge" />
 
-Website
+* **Moondream** `[ Vision Model ]`
+  > Compact, lightweight visual-language model built for fast edge inference.  
+  <img src="https://badgen.net/badge/Vision/Moondream/ff6b6b" alt="Moondream Badge" />
 
-[![Website](https://img.shields.io/badge/kraftaffix.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://kraftaffix.vercel.app)
+## Website
+
+<a href="https://kraftaffix.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Website-kraftaffix.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
+</a>
