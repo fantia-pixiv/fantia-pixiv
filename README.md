@@ -12,24 +12,6 @@ still learning
   </a>
 </p>
 
-## Local AI Ecosystem
-
-* **Ollama** `[ Runtime & Orchestration ]`
-  > Local engine for running and serving quantized models.  
-  <img src="https://badgen.net/badge/Engine/Ollama/000000?icon=terminal" alt="Ollama Badge" />
-
-* **Qwen** `[ Language Model ]`
-  > High-performance open-weight model for code and logic.  
-  <img src="https://badgen.net/badge/LLM/Qwen/615eff" alt="Qwen Badge" />
-
-* **Llama Stheno** `[ Instruction Model ]`
-  > Specialized fine-tune for complex conversational & contextual instruction.  
-  <img src="https://badgen.net/badge/Model/Stheno/412991" alt="Stheno Badge" />
-
-* **Moondream** `[ Vision Model ]`
-  > Compact, lightweight visual-language model built for fast edge inference.  
-  <img src="https://badgen.net/badge/Vision/Moondream/ff6b6b" alt="Moondream Badge" />
-
 ## Website
 
 <a href="https://kraftaffix.vercel.app" target="_blank">
